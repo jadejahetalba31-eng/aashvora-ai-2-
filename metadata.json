@@ -1,0 +1,6 @@
+{
+  "name": "AASHVORA AI",
+  "description": "Imagine It. Create It. Turn your imagination into videos with AASHVORA AI — cinematic Text-to-Video, Image-to-Video, 2D & 3D Animation, AI Character Creation, and Voiceover & Music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
